@@ -1,0 +1,7 @@
+/examples/
+/report*.html
+/report*.json
+*.zip
+.DS_Store
+.env
+.env.*
